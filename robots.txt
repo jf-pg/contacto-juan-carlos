@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://URL_PUBLICA/sitemap.xml
